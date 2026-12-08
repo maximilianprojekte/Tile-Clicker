@@ -6,4 +6,4 @@ used programm and version: Godot 4.x (GDScript)
 
 In this game, I showcase how I managed to change scenes, make intances of an object disappear when clicked on and how I managed to make a Tween happen after all instances have been removed from the scene tree.
 
-How to open: Click on the Folder called "TileClicker(codeexample)" and click on the .exe file "Tile-clicker (code example)".
+How to open: Click on the Folder called "TileClicker(code example)" and click on the .exe file "Tile-clicker (code example)".
