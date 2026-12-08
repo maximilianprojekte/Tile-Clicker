@@ -1,0 +1,218 @@
+[gd_scene format=3 uid="uid://c2wge8nrgqreq"]
+
+[ext_resource type="Script" uid="uid://blu7i2spjf5i" path="res://scenes/main scene/main_scene.gd" id="1_hf3m0"]
+[ext_resource type="PackedScene" uid="uid://cubm4xw7fexm4" path="res://scenes/tile/tile.tscn" id="1_tlql0"]
+
+[node name="main scene" type="Control" unique_id=31981404]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_hf3m0")
+
+[node name="ColorRect" type="ColorRect" parent="." unique_id=1184352659]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0, 1, 1, 1)
+
+[node name="Completion label" type="Label" parent="." unique_id=582246781]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -145.0
+offset_top = -84.5
+offset_right = 145.0
+offset_bottom = 84.5
+grow_horizontal = 2
+grow_vertical = 2
+scale = Vector2(1e-05, 1e-05)
+pivot_offset_ratio = Vector2(0.5, 0.5)
+theme_override_colors/font_color = Color(1, 0, 0, 1)
+theme_override_font_sizes/font_size = 60
+text = "Congrats!
+You did it!"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Button" parent="." unique_id=724198324 instance=ExtResource("1_tlql0")]
+layout_mode = 1
+
+[node name="Button2" parent="." unique_id=474459267 instance=ExtResource("1_tlql0")]
+layout_mode = 1
+offset_top = 179.0
+offset_bottom = 179.15198
+
+[node name="Button3" parent="." unique_id=301237035 instance=ExtResource("1_tlql0")]
+layout_mode = 1
+offset_top = 358.0
+offset_bottom = 358.15198
+
+[node name="Button4" parent="." unique_id=16203649 instance=ExtResource("1_tlql0")]
+layout_mode = 1
+offset_top = 537.0
+offset_bottom = 537.152
+
+[node name="Button5" parent="." unique_id=1813231227 instance=ExtResource("1_tlql0")]
+layout_mode = 1
+offset_left = 179.0
+offset_right = 179.44
+
+[node name="Button6" parent="." unique_id=854426706 instance=ExtResource("1_tlql0")]
+layout_mode = 1
+offset_left = 179.0
+offset_top = 179.0
+offset_right = 179.44
+offset_bottom = 179.15198
+
+[node name="Button7" parent="." unique_id=1355359789 instance=ExtResource("1_tlql0")]
+layout_mode = 1
+offset_left = 179.0
+offset_top = 358.0
+offset_right = 179.44
+offset_bottom = 358.15198
+
+[node name="Button8" parent="." unique_id=908791302 instance=ExtResource("1_tlql0")]
+layout_mode = 1
+offset_left = 179.0
+offset_top = 537.0
+offset_right = 179.44
+offset_bottom = 537.152
+
+[node name="Button9" parent="." unique_id=871282668 instance=ExtResource("1_tlql0")]
+layout_mode = 1
+offset_left = 358.0
+offset_right = 358.44
+
+[node name="Button10" parent="." unique_id=110268157 instance=ExtResource("1_tlql0")]
+layout_mode = 1
+offset_left = 358.0
+offset_top = 179.0
+offset_right = 358.44
+offset_bottom = 179.15198
+
+[node name="Button11" parent="." unique_id=1199161624 instance=ExtResource("1_tlql0")]
+layout_mode = 1
+offset_left = 358.0
+offset_top = 358.0
+offset_right = 358.44
+offset_bottom = 358.15198
+
+[node name="Button12" parent="." unique_id=1666753838 instance=ExtResource("1_tlql0")]
+layout_mode = 1
+offset_left = 358.0
+offset_top = 537.0
+offset_right = 358.44
+offset_bottom = 537.152
+
+[node name="Button13" parent="." unique_id=251272650 instance=ExtResource("1_tlql0")]
+layout_mode = 1
+offset_left = 537.0
+offset_right = 537.44
+
+[node name="Button14" parent="." unique_id=1868365036 instance=ExtResource("1_tlql0")]
+layout_mode = 1
+offset_left = 537.0
+offset_top = 179.0
+offset_right = 537.44
+offset_bottom = 179.15198
+
+[node name="Button15" parent="." unique_id=1720208788 instance=ExtResource("1_tlql0")]
+layout_mode = 1
+offset_left = 537.0
+offset_top = 358.0
+offset_right = 537.44
+offset_bottom = 358.15198
+
+[node name="Button16" parent="." unique_id=1280642002 instance=ExtResource("1_tlql0")]
+layout_mode = 1
+offset_left = 537.0
+offset_top = 537.0
+offset_right = 537.44
+offset_bottom = 537.152
+
+[node name="Button17" parent="." unique_id=145457255 instance=ExtResource("1_tlql0")]
+layout_mode = 1
+offset_left = 716.0
+offset_right = 716.44
+
+[node name="Button18" parent="." unique_id=132035311 instance=ExtResource("1_tlql0")]
+layout_mode = 1
+offset_left = 716.0
+offset_top = 179.0
+offset_right = 716.44
+offset_bottom = 179.15198
+
+[node name="Button19" parent="." unique_id=1282640069 instance=ExtResource("1_tlql0")]
+layout_mode = 1
+offset_left = 716.0
+offset_top = 358.0
+offset_right = 716.44
+offset_bottom = 358.15198
+
+[node name="Button20" parent="." unique_id=410929866 instance=ExtResource("1_tlql0")]
+layout_mode = 1
+offset_left = 716.0
+offset_top = 537.0
+offset_right = 716.44
+offset_bottom = 537.152
+
+[node name="Button21" parent="." unique_id=794850800 instance=ExtResource("1_tlql0")]
+layout_mode = 1
+offset_left = 895.0
+offset_right = 895.44
+
+[node name="Button22" parent="." unique_id=1996481480 instance=ExtResource("1_tlql0")]
+layout_mode = 1
+offset_left = 895.0
+offset_top = 179.0
+offset_right = 895.44
+offset_bottom = 179.15198
+
+[node name="Button23" parent="." unique_id=555805220 instance=ExtResource("1_tlql0")]
+layout_mode = 1
+offset_left = 895.0
+offset_top = 358.0
+offset_right = 895.44
+offset_bottom = 358.15198
+
+[node name="Button24" parent="." unique_id=651394358 instance=ExtResource("1_tlql0")]
+layout_mode = 1
+offset_left = 895.0
+offset_top = 537.0
+offset_right = 895.44
+offset_bottom = 537.152
+
+[node name="Button25" parent="." unique_id=1128992843 instance=ExtResource("1_tlql0")]
+layout_mode = 1
+offset_left = 1074.0
+offset_right = 1074.44
+
+[node name="Button26" parent="." unique_id=74032629 instance=ExtResource("1_tlql0")]
+layout_mode = 1
+offset_left = 1074.0
+offset_top = 179.0
+offset_right = 1074.44
+offset_bottom = 179.15198
+
+[node name="Button27" parent="." unique_id=2061334406 instance=ExtResource("1_tlql0")]
+layout_mode = 1
+offset_left = 1074.0
+offset_top = 358.0
+offset_right = 1074.44
+offset_bottom = 358.15198
+
+[node name="Button28" parent="." unique_id=1280128977 instance=ExtResource("1_tlql0")]
+layout_mode = 1
+offset_left = 1074.0
+offset_top = 537.0
+offset_right = 1074.44
+offset_bottom = 537.152
